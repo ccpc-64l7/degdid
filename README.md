@@ -1,6 +1,6 @@
 # deGDID
 
-Shop copy hosted by [CCPC Repair](https://ccpcrepair.com/degdid.html) in Tahlequah, Oklahoma.
+Shop copy hosted by [CCPC Repair](https://ccpcrepair.com/degdid.html).
 
 This is a defensive Windows tool for an unmanaged PC with one local profile. Protect blocks the Microsoft device-ID mint path, wipes the local copies, and checks that the ID stayed gone. It refuses domain, Entra, MDM, and multi-profile machines. It is not a full telemetry switch.
 
